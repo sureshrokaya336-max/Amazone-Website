@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+}
+
+
+.container{
+    display: flex;
+  
+    justify-content: space-evenly;
+    background-color: #e2e7e6;
+   
+    border: 2px solid black;
+    padding: 1rem;
+
+
+    
+}
+   
+
+.image-box{
+    border: 2px solid black;
+    height: 400px;
+    
+    background-color: white;
+    padding: 20px 0px 15px;
+    margin-top: 10px;
+    width: calc(100% /2 -220px);
+    overflow:hidden;
+   
+    
+}
+.image{
+    height: 400PX;
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border: 2px solid black;
+    width: calc(100% /2 -220px);
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+
+
+    
+}
+.image-box img{
+    justify-content: center;
+   
+    object-fit:cover;
+}
